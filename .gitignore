@@ -1,0 +1,54 @@
+# ─── Python / Django (backend) ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables — never commit real secrets
+.env
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+media/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# ─── Node / Vite (frontend) ─────────────────────────────────────────────────
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── IDE / OS ───────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ─── Local-only (editor agent settings, brokerless-dev artifacts) ───────────
+.claude/
+.celery-broker/
+# Celery filesystem-broker control/pidbox folder (created at runtime in cwd)
+backend/control/
+control/
+*.exchange
